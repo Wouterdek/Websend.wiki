@@ -4,6 +4,8 @@
 3. Stop the server.
 4. Edit the configuration file.
 
+If you wish to perform websend commands when specific Bukkit events occur, install [[WSEvents|WSEvents]]. 
+
 # Configuration
 
 When Websend runs for the first time, it generates its configuration files.
@@ -29,4 +31,4 @@ Note that a server reload is required to apply the changes to the configuration 
 
 # Usage
 Use the command "/ws argument0 argument1" or "/websend argument0 argument1" to start a request from Bukkit to PHP.
-<br>See this page for communication from PHP to Bukkit.
+<br>See [[this page|PHP to Bukkit]] for communication from PHP to Bukkit.
