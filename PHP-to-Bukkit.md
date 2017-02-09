@@ -1,5 +1,5 @@
 # PHP to Bukkit setup
-Prior to connecting to Websend from PHP, you need enable this feature in the configuration file. Once you have setup the Bukkit server with the Websend plugin, you can connect to Websend from PHP with the Websend.php script included in the Websend download.
+Prior to connecting to Websend from PHP, you need enable this feature in the [[configuration file|Setup and installation]]. Once you have setup the Bukkit server with the Websend plugin, you can connect to Websend from PHP with the Websend.php script included in the Websend download.
 Include Websend.php, construct a new Websend object, call the connect function and you should be connected and ready to go. From there you can do commands, print output to players/console, run scripts or even tap into plugin output.
 An example script is provided in the Websend download under "ExternalTimeSet.php". 
 
@@ -30,7 +30,7 @@ Returns true if the command was found, else false.
 Runs a script. The script has to be in the Websend scripts directory and has to be compiled and loaded before this is runned.
 * **startPluginOutputListening**
 `( string pluginname ) `<br>
-Start plugin output capture. For more information see this. 
+Start plugin output capture. Will probably not work. For more information see [this](https://dev.bukkit.org/projects/websend/pages/available-post-data). 
 * **stopPluginOutputListening**
 `( string pluginname ) `<br>
 Stop plugin output capture.<br>
